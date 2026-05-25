@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "943157484367",
+    "project_id": "practicaautenticacionmungarroc",
+    "storage_bucket": "practicaautenticacionmungarroc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:943157484367:android:60b37a77a8f089e4a5c33a",
+        "android_client_info": {
+          "package_name": "mungarro.carlos.practicaautenticacionmungarrocarlos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIhw5z50InNBYsWqSrHlnabu681PHBsWw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
