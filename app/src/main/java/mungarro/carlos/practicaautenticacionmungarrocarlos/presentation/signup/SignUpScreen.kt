@@ -34,7 +34,7 @@ import mungarro.carlos.practicaautenticacionmungarrocarlos.ui.theme.SelectedFiel
 import mungarro.carlos.practicaautenticacionmungarrocarlos.ui.theme.UnselectedField
 
 @Composable
-fun SignUpScreen(auth: FirebaseAuth) {
+fun SignUpScreen(auth: FirebaseAuth, function: () -> Unit) {
     var email by remember { mutableStateOf("") }
     var password by remember { mutableStateOf("") }
     var errorMessage by remember { mutableStateOf("") }
